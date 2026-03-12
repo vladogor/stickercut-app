@@ -1,0 +1,33 @@
+# StickerCut
+
+> Automatic image preparation for print-and-cut workflows. Converts raster images to SVG cut paths for plotter cutting, sticker production, and laser cutting.
+
+## What it does
+
+StickerCut is a web service at https://app.stickercut.ru that:
+
+1. Takes a raster image (PNG, JPG, PDF) up to 100 MB
+2. Automatically detects objects and removes the background
+3. Generates vector cut contours (SVG, PDF) with adjustable offset
+4. Supports sticker mode (solid contour) and stencil mode (internal cutouts)
+5. Handles batch processing and large format images up to A0/A1 at 300 DPI
+
+## Use cases
+
+- Print-and-cut sticker production
+- Vinyl cutting (Silhouette, Cricut, Roland, Graphtec)
+- Laser cutting file preparation
+- Stencil making
+- Logo vectorization for cutting
+- Ad agency and print shop workflows
+
+## Pricing
+
+- Free: 5 downloads/week, 5 projects, 30 files per project
+- PRO: 1,590 ₽/mo (annual) or 1,990 ₽/mo (monthly) — unlimited everything
+
+## Links
+
+- Website: https://stickercut.ru
+- App: https://app.stickercut.ru
+- Pricing: https://app.stickercut.ru/subscription
